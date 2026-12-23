@@ -4,7 +4,7 @@
 // intrusive linked list
 
 #include "types.h"
-#include "pointer_utils.h"
+#include "container_of.h"
 
 typedef struct __list_node
 {

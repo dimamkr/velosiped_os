@@ -2,7 +2,7 @@
 #define PAGING_H
 
 #include "types.h"
-#include "dynamic_array.h"
+#include "heap.h"
 #include "ram.h"
 
 // ВЕЗДЕ АДРЕС ВИРТУАЛЬНЫЙ ЕСЛИ НЕ УКАЗАНО ОБРАТНОЕ
